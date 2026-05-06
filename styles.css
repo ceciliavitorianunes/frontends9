@@ -1,0 +1,68 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    padding: 15px;
+}
+
+/* MENU */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* GALERIA */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.project {
+    background: #eee;
+    padding: 20px;
+    text-align: center;
+}
+
+/* RODAPÉ */
+footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.social-links {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+}
+/* TABLET */
+@media (min-width: 600px) {
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+    .gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
